@@ -31,33 +31,33 @@
 		<dc:title id="title">The Adventures of Tom Sawyer</dc:title>
 		<meta property="file-as" refines="#title">Adventures of Tom Sawyer, The</meta>
 		<dc:subject id="subject-1">Humorous stories</dc:subject>
-		<dc:subject id="subject-2">Bildungsromans</dc:subject>
-		<dc:subject id="subject-3">Boys--Fiction</dc:subject>
-		<dc:subject id="subject-4">Male friendship--Fiction</dc:subject>
-		<dc:subject id="subject-5">Adventure stories</dc:subject>
-		<dc:subject id="subject-6">Missouri--Fiction</dc:subject>
-		<dc:subject id="subject-7">Sawyer, Tom (Fictitious character)--Fiction</dc:subject>
-		<dc:subject id="subject-8">Child witnesses--Fiction</dc:subject>
-		<dc:subject id="subject-9">Runaway children--Fiction</dc:subject>
-		<dc:subject id="subject-10">Mississippi River Valley--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85062975</meta>
+		<dc:subject id="subject-2">Bildungsromans</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2003003087</meta>
+		<dc:subject id="subject-3">Boys--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2007101907</meta>
+		<dc:subject id="subject-4">Male friendship--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008107166</meta>
+		<dc:subject id="subject-5">Adventure stories</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh85001072</meta>
+		<dc:subject id="subject-6">Missouri--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008107219</meta>
+		<dc:subject id="subject-7">Sawyer, Tom (Fictitious character)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008111204</meta>
+		<dc:subject id="subject-8">Child witnesses--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008100424</meta>
+		<dc:subject id="subject-9">Runaway children--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2008110345</meta>
+		<dc:subject id="subject-10">Mississippi River Valley--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">sh2008107228</meta>
 		<meta property="schema:genre">Fiction</meta>
